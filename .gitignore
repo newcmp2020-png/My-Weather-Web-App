@@ -1,0 +1,20 @@
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Compiled Java files
+*.class
+
+# Generated build files
+/build/
+/target/
+/bin/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
