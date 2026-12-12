@@ -30,6 +30,22 @@ This application allows users to search for weather information of different cit
 
 
 
+## 📸 Screenshots
+
+### 🏠 Homepage
+
+![Weather App Homepage](screenshots/home.webp)
+
+### 🌤️ Weather Result
+
+![Weather Result - Surat](screenshots/weather-result.webp)
+
+## 👨‍💻 Author & Team Lead
+
+**RK** — Team Lead
+
+
+
 \## 🛠️ Technologies Used
 
 
