@@ -241,7 +241,7 @@ OPENWEATHER\_API\_KEY=your\_api\_key\_here
 
 
 
-Never upload your actual API key or `.env` file to GitHub.
+Note :- Never upload your actual API key or `.env` file to GitHub.
 
 
 ## 🚀 Deployment
